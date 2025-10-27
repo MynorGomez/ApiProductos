@@ -1,0 +1,8 @@
+SELECT TOP (1000) [id_producto]
+      ,[codigo]
+      ,[producto]
+      ,[descripcion]
+      ,[presentacion]
+      ,[precio_costo]
+      ,[fecha_vencimiento]
+  FROM [db_empresa].[dbo].[productos]
